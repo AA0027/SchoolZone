@@ -1,11 +1,13 @@
 #include <iostream>
-#include <cstdint>
+#include <iomanip>  // std::hex, std::setw, std::setfill
+#include <vector>
 
-void main()
-{
-	uint8_t k = 0x01;
-	uint8_t t = 1;
+#include "Serial.h"
 
-	std::cout << +static_cast<uint8_t>(k) << std::endl;
-	std::cout << +static_cast<uint8_t>(t) << std::endl;
+int main() {
+
+	Serial serial;
+	serial.sendXGTFrame(1); // Example usage with alertType 1 (Caution)
+
+    return 0;
 }
